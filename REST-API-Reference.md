@@ -8,9 +8,9 @@
 
 PARAMETERS
 
-| Type  | Name | Description | Required | Schema | 
+| Name  | Type | Description | Required | Schema | 
 | ----  | ---- | ------------| -------- | ------ |
-| PathParameter | userId  | User id | true | string |
+| userId | PathParameter | User id | true | string |
 
 RESPONSES 
 
@@ -29,9 +29,9 @@ RESPONSES
 
 PARAMETERS
 
-| Type  | Name | Description | Required | Schema | 
+| Name  | Type | Description | Required | Schema | 
 | ----  | ---- | ------------| -------- | ------ |
-| PathParameter | id  | Notification id | true | String |
+| id | PathParameter  | Notification id | true | String |
 
 RESPONSES 
 
@@ -50,9 +50,9 @@ RESPONSES
 
 PARAMETERS
 
-| Type  | Name | Description | Required | Schema | 
+| Name  | Type | Description | Required | Schema | 
 | ----  | ---- | ------------| -------- | ------ |
-| PathParameter | id  | Notification id | true | String |
+| id | PathParameter | Notification id | true | String |
 
 RESPONSES 
 
@@ -71,7 +71,7 @@ RESPONSES
 
 PARAMETERS
 
-| Type  | Name | Description | Required | Schema | 
+| Name  | Type | Description | Required | Schema | 
 | ----  | ---- | ------------| -------- | ------ |
 | - | - |   -  | - | - |
 
