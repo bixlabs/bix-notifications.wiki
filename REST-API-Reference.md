@@ -24,14 +24,14 @@ RESPONSES
 ### Updates a notification by id
 
 ``` 
-   PUT /notifications/:notificationId 
+   PUT /notifications/:id 
 ```
 
 PARAMETERS
 
 | Type  | Name | Description | Required | Schema | 
 | ----  | ---- | ------------| -------- | ------ |
-| PathParameter | notificationId  | Notification id | true | String |
+| PathParameter | id  | Notification id | true | String |
 
 RESPONSES 
 
@@ -45,14 +45,14 @@ RESPONSES
 ### Removes a notification by id
 
 ``` 
-   DELETE /notifications/:notificationId 
+   DELETE /notifications/:id 
 ```
 
 PARAMETERS
 
 | Type  | Name | Description | Required | Schema | 
 | ----  | ---- | ------------| -------- | ------ |
-| PathParameter | notificationId  | Notification id | true | String |
+| PathParameter | id  | Notification id | true | String |
 
 RESPONSES 
 
